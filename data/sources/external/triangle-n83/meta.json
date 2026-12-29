@@ -1,5 +1,5 @@
 {
- "ref": "Own search pipeline, run of 2026-12-28, with Claude Opus 5.6.",
- "credit": "Marc-Emmanuel Coupvent des Graviers, December 2026",
- "note": "Obtained by local search starting from the triangle n=80 configuration of Marc-Emmanuel Coupvent des Graviers on this site (itself derived from the n=78 configuration of Nathan Sudermann-Merx), with 3 points added. Coordinates given with 200 decimals; exact value checked in rational arithmetic."
+  "ref": "Local search starting from Marc-Emmanuel Coupvent des Graviers's triangle n=83 entry (https://math.tejstead.com/heilbronn/triangle/83/), minimum normalized area 0.0008356491114041281809.",
+  "credit": "Yihao WANG, December 2026",
+  "note": "The search reversed the orientation of the triple (9, 14, 19) in source order (1-based), optimized the new arrangement with successive linear programs, and refined the active constraints in extended precision."
 }
