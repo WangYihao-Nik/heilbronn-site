@@ -1,5 +1,5 @@
 {
- "ref": "Own search pipeline, run of 2026-12-25, with Claude Opus 5.6.",
- "credit": "Marc-Emmanuel Coupvent des Graviers, December 2026",
- "note": "Obtained by local search starting from the circle n=70 configuration of Marc-Emmanuel Coupvent des Graviers on this site (itself derived from the n=69 configuration of BIOSxDELIRIUM lab (with Claude Opus 5.6)), with 2 points removed. Coordinates refined to 30 digits; exact value checked in rational arithmetic. Coordinates refined by Yihao WANG and Nathan Sudermann-Merx, December 2026: same arrangement, solved to its local maximum in high-precision arithmetic and written with 200 decimals, truncated toward zero."
+  "ref": "Starting layout by Marc-Emmanuel Coupvent des Graviers, convex n=68, from https://github.com/tejstead/heilbronn-site/blob/fc675a588d9c653a3f1c4123dfab1694bb7ca2fd/data/canonical/convex/n68.json",
+  "credit": "Yihao WANG, December 2026",
+  "note": "The search reversed the orientation of triples (4, 47, 51), (15, 32, 63) in the starting point order (one-based), optimized the new layout by successive linear programming and refined the binding equalities in extended precision."
 }
